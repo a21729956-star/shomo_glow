@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "577052433092",
+    "project_id": "shomo-glow-44145",
+    "storage_bucket": "shomo-glow-44145.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577052433092:android:93024c0838704f296dc791",
+        "android_client_info": {
+          "package_name": "com.example.shomo_glow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "577052433092-2nkn74mlrrriikv7gh5l0ktnrd8n5ogt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shomo_glow",
+            "certificate_hash": "1c06a7963b25294f172fb4417c11cea25d9c1220"
+          }
+        },
+        {
+          "client_id": "577052433092-2f0eqad2m3jp8jdmkk3abp2pged0a5ln.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBexTbRnOxwQmJXJBoigfaBM2qqqDiLoS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "577052433092-2f0eqad2m3jp8jdmkk3abp2pged0a5ln.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

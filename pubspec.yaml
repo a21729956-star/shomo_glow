@@ -1,0 +1,40 @@
+name: shomo
+description: "Shomo Glow — handmade candles store (Flutter + Firebase)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# ╔══════════════════════════════════════╗
+# ║  المكتبات (pub.dev)                   ║
+# ╚══════════════════════════════════════╝
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # ── Firebase ──
+  firebase_core: ^5.2.0      # تشغيل Firebase
+  firebase_auth: ^7.1.0      # الدخول والتسجيل
+  cloud_firestore: ^7.2.0    # قاعدة البيانات
+  google_sign_in: 6.2.1      # الدخول بحساب Google
+
+  # ── الشكل ──
+  google_fonts: ^6.2.1       # الخطوط
+  awesome_dialog: ^3.3.0     # رسائل النجاح والخطأ
+  video_player: ^2.14.1      # فيديوهات الهوم
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0      # فحص نظافة الكود
+
+# ╔══════════════════════════════════════╗
+# ║  الصور والفيديوهات                    ║
+# ╚══════════════════════════════════════╝
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/videos/
