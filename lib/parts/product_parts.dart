@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import '../classes/products.dart';
-import '../firebase/shomo_firebase.dart';
 import '../style.dart';
 
 // ╔══════════════════════════════════════════════╗
@@ -112,12 +111,7 @@ void addToCart(BuildContext context, Product product) {
     );
     return;
   }
-  if (!Session.currentUser.canBuy) {
-    messenger.showSnackBar(
-      const SnackBar(content: Text('Please log in to buy')),
-    );
-    return;
-  }
+  // ── حتى الزائر يقدر يزيد للسلة، والدخول يطلبه وقت الشراء ──
   Cart.instance.add(product);
   messenger.showSnackBar(
     SnackBar(content: Text('${product.name} added to cart')),

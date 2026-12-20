@@ -198,9 +198,11 @@ class ShomoAuth {
 
   // ┌──── خروج ────┐
   Future<void> logout() async {
+    final wasGuest = !Session._currentUser.canBuy; // ← الزائر سلته تقعد لما يدخل
     await _auth.signOut();
     await GoogleSignIn().signOut(); // ← باش يسألك على الحساب المرة الجاية
     Session._currentUser = const Guest();
+    if (wasGuest) return;
     Cart.instance.clear();
     Favorites.instance.clear();
   }

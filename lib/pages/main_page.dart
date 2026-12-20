@@ -223,6 +223,24 @@ class _FavoritesPage extends StatelessWidget {
 class _CartPage extends StatelessWidget {
   const _CartPage();
 
+  // ┌──── الشراء: الزائر لازم يدخل أول (السلة تقعد كيف هي) ────┐
+  void _checkout(BuildContext context) {
+    if (Session.currentUser.canBuy) {
+      Navigator.of(context)
+          .push(MaterialPageRoute(builder: (_) => const CheckoutPage()));
+      return;
+    }
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(
+        content: const Text('Log in to complete your order'),
+        action: SnackBarAction(
+          label: 'Log in',
+          onPressed: () => Navigator.of(context).pushNamed("login"),
+        ),
+      ));
+  }
+
   @override
   Widget build(BuildContext context) {
     final cart = Cart.instance;
@@ -285,9 +303,7 @@ class _CartPage extends StatelessWidget {
                       style: FilledButton.styleFrom(
                           backgroundColor: ShomoColors.walnut,
                           shape: const StadiumBorder()),
-                      onPressed: () => Navigator.of(context).push(
-                          MaterialPageRoute(
-                              builder: (_) => const CheckoutPage())),
+                      onPressed: () => _checkout(context),
                       child: const Text('Checkout'),
                     ),
                   ),
